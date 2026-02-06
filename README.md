@@ -22,10 +22,3 @@
 
 ### 📫 Connect with Me
 - Email: shani17062004@gmail.com
-- LinkedIn: https://www.linkedin.com/in/shani-sonwani-a74670300?utm_source=share_via&utm_content=profile&utm_medium=member_ios
-
-
-<!---
-Shanisonwani7/Shanisonwani7 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
