@@ -17,8 +17,15 @@
 - Tools: Git, GitHub, VS Code  
 
 ### 📌 Projects
-- Online Voting System  
-- Storage Management System  
+
+• Online Gym Management Web Application (React.js)
+  – Frontend web application built using React.js, JavaScript, HTML, and CSS  
+  – Features: Login & Registration UI, Gym information pages, Equipment listing  
+  – GitHub: https://github.com/Shanisonwani7/online-gym-api
+
+• Online Voting System  
+• Storage Management System
+ 
 
 ### 📫 Connect with Me
 - Email: shani17062004@gmail.com
