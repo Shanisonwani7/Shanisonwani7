@@ -27,11 +27,9 @@
   - Features: Login & Registration, Members, Trainers, Membership Plans, Payments, Attendance, Workouts
   - GitHub: https://github.com/Shanisonwani7/Online-gym-management
 
-- **Farm-to-Door E-commerce** (Aug 2025–Jan 2026) — React, Node.js, Express, PostgreSQL — 100+ simulated users
-
 - **eVote System** (Feb–Jun 2025) — Node.js, Express, SQL — with MFA
 
 ### 📫 Connect with Me
 
-- Email: shani17062004@gmail.com
+- Email: shani17062004@gmail.com 
 - LinkedIn: https://www.linkedin.com/in/shani-sonwani-a74670300
